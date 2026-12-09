@@ -18,5 +18,5 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/DarkEden-coding/scytheautoupdate"
-"Bug Tracker" = "https://github.com/DarkEden-coding/scytheautoupdate/issues"
+"Homepage" = "https://github.com/ElliotScully/scytheautoupdate"
+"Bug Tracker" = "https://github.com/ElliotScully/scytheautoupdate/issues"
